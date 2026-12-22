@@ -4,3 +4,4 @@ Here i am submitting the lab tasks of AICT to have a folder conatining all the m
 ## MS Word file 
 ## MS Excel files
 Moez Haider-Lab Assignment 2(i).pdf
+2026-CE-55 _Lab 2 (ii).pdf xlsx.pdf
