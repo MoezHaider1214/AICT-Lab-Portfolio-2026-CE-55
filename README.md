@@ -1,22 +1,27 @@
 # ICT Lab Portfolio 2026-CE-55
+
 **Name:** Moez Haider
 **Roll No:** CE-55
 **Course:** ICT Lab
-**Semester:** 1st Semester
+
 
 ## My Lab Files
 
 ### Ms Word
-- [Lab_Task_1 - MS Word Document Formatting](<Ms Word/Lab_Task_1>)
+
+* [Lab\_Task\_1 - MS Word Document Formatting](Ms%20Word/Lab_Task_1)
 
 ### Ms Excel
-- [Lab_Task_2(i) - MS Excel Basics](<Ms Excel/Lab_Task_2(i)>)
-- [Lab_Task_2(ii) - MS Excel Formulas and Data](<Ms Excel/Lab_Task_2(ii)>)
+
+* [Lab\_Task\_2(i) - MS Excel Basics](Ms%20Excel/Lab_Task_2%28i%29)
+* [Lab\_Task\_2(ii) - MS Excel Formulas and Data](Ms%20Excel/Lab_Task_2%28ii%29)
 
 ### Snap Programming
-- [Lab_Task_3 - Snap Programming Basics](<Snap Programming/Lab_Task_3>)
-- [Lab_Task_4(i) - Snap Programming Part 1](<Snap Programming/Lab_Task_4(i)>)
-- [Lab_Task_4(ii) - Snap Programming Part 2](<Snap Programming/Lab_Task_4(ii)>)
-- [Lab_Task_5 - Snap Programming Loops and Conditions](<Snap Programming/Lab_Task_5>)
-- [Lab_Task_6 - Lists in Snap Programming](<Snap Programming/Lab_Task_6>)
-- 
+
+* [Lab\_Task\_3 - Snap Programming Basics](Snap%20Programming/Lab_Task_3)
+* [Lab\_Task\_4(i) - Snap Programming Part 1](Snap%20Programming/Lab_Task_4%28i%29)
+* [Lab\_Task\_4(ii) - Snap Programming Part 2](Snap%20Programming/Lab_Task_4%28ii%29)
+* [Lab\_Task\_5 - Snap Programming Loops and Conditions](Snap%20Programming/Lab_Task_5)
+* [Lab\_Task\_6 - Lists in Snap Programming](Snap%20Programming/Lab_Task_6)
+* 
+
