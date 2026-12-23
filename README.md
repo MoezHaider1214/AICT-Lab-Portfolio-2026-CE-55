@@ -3,7 +3,7 @@
 **Name:** Moez Haider
 **Roll No:** CE-43
 **Course:** ICT Lab
-
+main in github and master in git
 
 ## My Lab Files
 
